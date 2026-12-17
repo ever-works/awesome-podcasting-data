@@ -1,0 +1,12 @@
+name: "Marly Studio"
+description: "Turns Twitch, Kick, and TikTok stream VODs into captioned 9:16 vertical Shorts with AI highlight detection, including long-form podcast and talk streams. Free tier of 4 hours a week, no signup."
+source_url: "https://marly.studio/"
+category: "AI Editing"
+tags:
+  - "ai-editing"
+  - "free"
+  - "browser-based"
+  - "vod-clipping"
+icon_url: "https://icons.duckduckgo.com/ip3/marly.studio.ico"
+markdown: "## Pricing\n\nFree tier: 4 hours a week, no signup, small watermark on free exports. Paid removes the watermark.\n\n## Links\n\n- Website: <https://marly.studio/>\n"
+updated_at: "2026-12-17 09:38"
