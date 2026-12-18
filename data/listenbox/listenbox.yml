@@ -1,0 +1,13 @@
+name: "Listenbox"
+description: "Podcast hosting for YouTube creators. It imports a channel's back catalog as audio or video episodes with their original dates, sends the feed to Apple Podcasts, Spotify and other apps, and includes a podcast website, analytics and an API. Paid plans with a 30-day refund."
+source_url: "https://listenbox.app/"
+category: "Podcast Hosting"
+tags:
+  - "podcast-hosting"
+  - "paid"
+  - "video"
+  - "analytics"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/listenbox.app.ico"
+markdown: "## Pricing\n\nPaid: audio plans from $19/mo, video plans from $39/mo, with a full refund within 30 days.\n\n## Links\n\n- Website: <https://listenbox.app/>\n- Pricing: <https://listenbox.app/pricing/>\n"
+updated_at: "2026-12-19 12:00"
