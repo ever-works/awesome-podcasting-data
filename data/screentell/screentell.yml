@@ -1,0 +1,12 @@
+name: "Screentell"
+description: "Screentell is a browser-based screen recorder and video editor that captures screen, camera and audio in the browser. Recordings are trimmed, speed-adjusted and enriched with focus zoom, 3D camera transforms and vector annotations in the same tab, and rendering runs client-side so footage stays on the device it was captured on. It suits product demos, tutorials, onboarding guides and video podcasts."
+source_url: "https://screentell.com/"
+category: "Recording & Production"
+tags:
+  - "recording-and-production"
+  - "video-editing"
+  - "browser-based"
+  - "freemium"
+icon_url: "https://screentell.com/icon-512.png"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://screentell.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-12-26 17:55"
