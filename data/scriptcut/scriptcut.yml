@@ -1,0 +1,13 @@
+name: "ScriptCut"
+description: "Paper edit tool for interviews and podcasts. It transcribes recordings, lets producers pick and arrange quotes in the transcript and play them back, then exports a cut sheet or a rough cut for video editing software."
+source_url: "https://scriptcut.io/"
+category: "Recording & Production"
+tags:
+  - "freemium"
+  - "transcription"
+  - "video-editing"
+  - "ai-powered"
+  - "browser-based"
+icon_url: "https://icons.duckduckgo.com/ip3/scriptcut.io.ico"
+markdown: "## Details\n\nScriptCut is a browser tool for choosing the story of an interview before the edit. It transcribes recordings and labels the speakers, then producers pick quotes in the transcript, put them in order and play the result back.\n\n- Cut sheet with timecodes as plain text\n- AI search and first drafts from real quotes (ProAI plan)\n- Client review links that work without an account (paid plans)\n- Rough cut export to DaVinci Resolve, Premiere Pro, Final Cut Pro and Avid (paid plans)\n\nIt is made by Visioneers LLC in California.\n\n## Pricing\n\nThe free plan covers selecting and arranging on three projects, with transcription at $4 an hour. Starter is $19 a month, ProAI $35, Social $21 and Team $99 for two seats, with lower prices when billed annually. ProAI and Social have a 7-day trial.\n\n## Links\n\n- Website: <https://scriptcut.io/>\n- Pricing: <https://scriptcut.io/pricing>\n"
+updated_at: "2026-12-29 08:16"
