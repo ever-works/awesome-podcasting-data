@@ -1,0 +1,12 @@
+name: "SpotLint"
+description: "For podcast producers editing a host-read ad. Compare two episode transcripts and their show notes against a sponsor brief to catch late mentions, code mismatches and missing links."
+source_url: "https://spotlint.chalky-tern-0388.chatgpt.site/compare"
+category: "Recording & Production"
+tags:
+  - "recording-and-production"
+  - "monetization-and-ads"
+  - "browser-based"
+  - "free-plan"
+icon_url: "https://spotlint.chalky-tern-0388.chatgpt.site/assets/app-192.png"
+markdown: "## Details\n\nA producer can import an SRT or VTT transcript, paste the corresponding episode notes and compare two cuts for sponsor-read changes. The report separates newly introduced issues from fixes. It uses the first matching cue to flag a late mention and can catch a typo in the notes even when the code in the transcript is correct.\n\nThe browser checks text locally. The producer still needs to listen to the final episode for the actual read and its timing.\n\n## Pricing\n\nThe individual checker and two-cut comparison are free without signup. A custom agency batch service is quoted separately.\n\n## Links\n\n- [Compare two cuts](https://spotlint.chalky-tern-0388.chatgpt.site/compare)\n- [Podcast example with WebVTT files, matching show notes and a brief](https://github.com/14685871a26-droid/spotlint/tree/main/examples/podcast)\n"
+updated_at: "2026-12-30 10:58"
