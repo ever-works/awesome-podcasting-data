@@ -6,7 +6,7 @@ The browser checks text locally. The producer still needs to listen to the final
 
 ## Pricing
 
-The individual checker and two-cut comparison are free without signup. A custom agency batch service is quoted separately.
+The individual checker and two-cut comparison are free without signup. A custom agency pilot for batches of up to 100 caption files costs $490 per campaign.
 
 ## Links
 
